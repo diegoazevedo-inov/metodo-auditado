@@ -21,8 +21,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Prova do guard 1 (paleta)
-        run: bash proofs/prova_guard1.sh | tail -1
+        run: bash proofs/prova_guard1.sh
       - name: Prova do guard 2 (catraca responsiva)
-        run: bash proofs/prova_guard2.sh | tail -1
+        run: bash proofs/prova_guard2.sh
       - name: Prova do guard 3 (contraste)
-        run: bash proofs/prova_guard3.sh | tail -1
+        run: bash proofs/prova_guard3.sh
