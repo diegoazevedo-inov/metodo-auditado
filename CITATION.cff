@@ -7,8 +7,8 @@ authors:
   - given-names: "Diêgo"
     family-names: "Azevedo"
     orcid: "https://orcid.org/0009-0009-1839-7476"
-version: "1.0.0"
-date-released: "2026-11-15"
+version: "1.0.1"
+date-released: "2026-12-10"
 license: Apache-2.0
 repository-code: "https://github.com/diegoazevedo-inov/metodo-auditado"
 keywords:

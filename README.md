@@ -76,8 +76,10 @@ correção: os verificadores e as especificações que impedem a dívida de volt
 
 Na primeira aplicação completa do método, numa aplicação web em produção:
 
-- **Responsividade:** de 60 rotas com estouro de layout para zero, comprovado
-  por assinatura reprodutível.
+- **Responsividade:** de 40 combinações de rota e tela com estouro de layout para
+  zero, comprovado por assinatura reprodutível. A primeira medição acusava 60; a
+  auditoria tirou 20 falsos positivos (recortes decorativos e medições
+  contaminadas) antes da correção.
 - **Tema:** de 6.606 cores fixas no código para zero, com dois temas e contraste
   validado.
 - **Navegação:** de 93% quebrada para navegação que preserva o contexto.

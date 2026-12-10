@@ -1,7 +1,7 @@
 # Eixo 3 — Responsividade/Harmonia (remediação)
 
 O eixo mais denso do kit: nasceu do ciclo H0→H2 do app do ciclo 2026 (2026-07-20 → 2026-07-24), que levou
-**60 rotas quebradas medidas → 0** em 4 lotes, com prova por assinatura sha256 e zero mudança de
+**40 combinações de rota e tela quebradas → 0** em 4 lotes (a primeira medição acusava 60; a auditoria tirou 20 falsos positivos), com prova por assinatura sha256 e zero mudança de
 comportamento auditada lote a lote. Tudo abaixo é regra paga com medição real. Os verificadores
 deste eixo (detector de estouro, varredura, consolidador, catraca de layout) estão em `guards/`.
 
@@ -40,7 +40,7 @@ grep -rnE 'text-\[(9|10)px\]' src --include="*.tsx" | wc -l
 
 No app do ciclo 2026: **34 de 85 páginas (40%) sem nenhuma classe responsiva**, 51 `whitespace-nowrap`,
 só 56 truncamentos, 42 `w-[Npx]`, 28 arquivos com tabela × pareamento incerto, 1.351 fontes <11px.
-Esses números viraram, na H0, **60 rotas quebradas medidas** — a estimativa por grep subestima e
+Esses números viraram, na H0, **60 rotas quebradas medidas** (40 depois que a auditoria tirou os falsos positivos) — a estimativa por grep subestima e
 superestima ao mesmo tempo; por isso a fase seguinte é instrumentar, não corrigir.
 
 ---

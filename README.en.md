@@ -63,8 +63,10 @@ its defects.
 
 In the method's first full application, on a production web app:
 
-- **Responsive layout:** from 60 routes with layout overflow to zero, proven by
-  a reproducible signature.
+- **Responsive layout:** from 40 route-and-screen combinations with layout
+  overflow to zero, proven by a reproducible signature. The first measurement
+  reported 60; the audit removed 20 false positives (decorative clipping and
+  contaminated measurements) before the fix.
 - **Theme:** from 6,606 hardcoded colors to zero, with two themes and validated
   contrast.
 - **Navigation:** from 93% broken to navigation that keeps its context.

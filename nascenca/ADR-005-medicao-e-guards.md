@@ -5,7 +5,7 @@
 ## Contexto
 
 No projeto-origem (o app do ciclo 2026), qualidade visual/estrutural era verificada por olho e
-por relato. Resultado acumulado: 6.606 cores hardcoded, 60 rotas estourando, navegação
+por relato. Resultado acumulado: 6.606 cores hardcoded, 40 combinações de rota e tela estourando, navegação
 93% hardcoded e uma PWA que não instalava — cada eixo custou um ciclo de remediação de
 semanas com auditoria adversarial. As duas causas-raiz: (1) não havia MEDIÇÃO
 reproduzível (opinião no lugar de número), (2) não havia GUARD impedindo a dívida nova.

@@ -108,5 +108,5 @@ Regras que valem em toda fase:
 - Projeto existente: remediação, um eixo por vez, na ordem da dor (a auditoria medida
   inicial de cada eixo — 30 min de greps — diz onde dói mais).
 - Projeto novo: [nascenca/](nascenca/) inteiro ANTES da primeira tela. Custa horas;
-  a alternativa custou meses (60→0 levou 4 lotes; 86 dívidas de guard levaram semanas
+  a alternativa custou meses (40→0 levou 4 lotes; 86 dívidas de guard levaram semanas
   para descer a 67 — no dia 0 a baseline é ZERO de graça).

@@ -1,7 +1,7 @@
 # ADR-003 — Layout responsivo por gabarito, varredura-como-spec e guard com baseline ZERO
 
 **Status**: modelo de nascença (adotar ANTES da primeira tela)
-**Origem**: ciclo H0→H2 do app do ciclo 2026 — 60 rotas quebradas medidas → 0 em 4 lotes.
+**Origem**: ciclo H0→H2 do app do ciclo 2026 — 40 combinações de rota e tela quebradas → 0 em 4 lotes (a primeira medição acusava 60; a auditoria tirou 20 falsos positivos).
 
 ## Contexto
 
